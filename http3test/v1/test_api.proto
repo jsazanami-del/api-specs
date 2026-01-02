@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+package http3test.v1;
+
+message TestApiRequest {
+    string name = 1;
+}
+
+message TestApiResponse {
+    string message = 1;
+}

@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+package http3test.v1;
+
+import "http3test/v1/test_api.proto";
+
+service TestService {
+    rpc TestApi(TestApiRequest) returns (TestApiResponse){} ;
+}
